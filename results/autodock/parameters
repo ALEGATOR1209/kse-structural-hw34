@@ -1,0 +1,7 @@
+Date: Wed 08 Apr 2026 08:56:25 
+Ligand: COC(=O)/C=C/C(=O)O
+Method: Vina
+Target: protein.pdb
+Sampling exhaustivity: 4
+Box size: 20 20 17
+Box center: 3.0 2.0 20.0
